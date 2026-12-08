@@ -11,12 +11,12 @@
 
 Sou médico e cirurgião-dentista, pesquisador e professor, com vínculos acadêmicos no Brasil e no Paraguai. Uso código para resolver problemas que vejo no consultório, na sala de aula e na pesquisa: prontuários que registram quem leu o quê, questionários que chegam ao médico antes da consulta e análises de dados públicos de saúde.
 
-| | |
-|---|---|
-| **Clínica** | Medicina pela UITF e Odontologia pela UNIEVANGÉLICA |
-| **Pesquisa** | Epidemiologia de doenças infecciosas com dados brasileiros do SINAN e do DATASUS: tuberculose, sífilis gestacional e congênita, meningite. Revisor de periódicos indexados da Elsevier |
-| **Ensino** | Curso Técnico em Enfermagem, com aulas de urgência e emergência |
-| **Design** | Identidade visual e interfaces, do logotipo à tela |
+<table>
+  <tr><td><b>Clínica</b></td><td>Medicina pela UITF e Odontologia pela UNIEVANGÉLICA</td></tr>
+  <tr><td><b>Pesquisa</b></td><td>Epidemiologia de doenças infecciosas com dados brasileiros do SINAN e do DATASUS: tuberculose, sífilis gestacional e congênita, meningite. Revisor de periódicos indexados da Elsevier</td></tr>
+  <tr><td><b>Ensino</b></td><td>Curso Técnico em Enfermagem, com aulas de urgência e emergência</td></tr>
+  <tr><td><b>Design</b></td><td>Identidade visual e interfaces, do logotipo à tela</td></tr>
+</table>
 
 ## O que estou construindo
 
@@ -61,8 +61,8 @@ Os repositórios são privados. Aqui fica o resumo de cada projeto.
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1b2133?style=for-the-badge&logo=postgresql&logoColor=8fb3ff">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1b2133?style=for-the-badge&logo=supabase&logoColor=e6a845">
   <img alt="Figma" src="https://img.shields.io/badge/Figma-1b2133?style=for-the-badge&logo=figma&logoColor=f3f1ea">
-  <img alt="Illustrator" src="https://img.shields.io/badge/Illustrator-1b2133?style=for-the-badge&logo=adobeillustrator&logoColor=e6a845">
-  <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-1b2133?style=for-the-badge&logo=adobephotoshop&logoColor=8fb3ff">
+  <img alt="Illustrator" src="https://img.shields.io/badge/Illustrator-1b2133?style=for-the-badge">
+  <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-1b2133?style=for-the-badge">
 </p>
 
 ## Contribuições
