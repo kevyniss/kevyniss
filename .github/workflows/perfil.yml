@@ -44,6 +44,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d.json
+      - name: Tirar a pizza de linguagens (vazia sem os repositórios privados)
+        run: python3 .github/scripts/sem-pizza.py profile-3d-contrib/perfil-3d.svg
       - name: Salvar a imagem
         run: |
           git config user.name github-actions
