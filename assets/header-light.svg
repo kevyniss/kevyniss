@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="t d">
+  <title id="t">Kevyn Felipe Mendes</title>
+  <desc id="d">Médico, cirurgião-dentista, pesquisador e professor. Um traçado de eletrocardiograma se transforma no símbolo de código.</desc>
+  <defs>
+    <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#efe9dc" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#b8771a" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#b8771a"/>
+      <stop offset="1" stop-color="#b8771a"/>
+    </linearGradient>
+    <style>
+      .ecg{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 2.6s cubic-bezier(.6,.1,.2,1) .3s forwards}
+      .code{opacity:0;animation:pop .6s ease-out 2.7s forwards}
+      .dot{animation:pulse 1.6s ease-in-out 3s infinite}
+      .fadein{opacity:0;animation:pop .8s ease-out forwards}
+      .d1{animation-delay:.1s} .d2{animation-delay:.35s} .d3{animation-delay:.6s}
+      .rot{font-family:Cascadia Mono, Consolas, 'SFMono-Regular', monospace;font-size:17px;fill:#3e4659;opacity:0}
+      .r0{animation:rot 12.8s linear infinite;animation-delay:-12.8s}
+      .r1{animation:rot 12.8s linear infinite;animation-delay:-9.6s}
+      .r2{animation:rot 12.8s linear infinite;animation-delay:-6.4s}
+      .r3{animation:rot 12.8s linear infinite;animation-delay:-3.2s}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+      @keyframes rot{0%{opacity:0}3%{opacity:1}22.0%{opacity:1}25.0%{opacity:0}100%{opacity:0}}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.ecg{animation:none;stroke-dashoffset:0}.code,.fadein{animation:none;opacity:1}.rot{animation:none}.r0{opacity:1}.dot,.cursor{animation:none}}
+    </style>
+  </defs>
+  <rect width="1280" height="340" rx="20" fill="#fbf8f1"/>
+  <rect width="1280" height="340" rx="20" fill="url(#g)" opacity=".6"/>
+  <rect x=".5" y=".5" width="1279" height="339" rx="19.5" fill="none" stroke="#e2dac8"/>
+
+  <g class="fadein d1">
+    <circle class="dot" cx="72" cy="72" r="5" fill="#b8771a"/>
+    <text x="88" y="78" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#7a7f8c">PIRES DO RIO · GOIÁS · BRASIL</text>
+  </g>
+  <g class="fadein d2">
+    <text x="64" y="160" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="-1.2" fill="#1b2133">Kevyn Felipe <tspan font-style="italic" fill="#b8771a">Mendes</tspan></text>
+  </g>
+  <g class="fadein d3">
+    <text x="66" y="206" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#3e4659">Médico · Cirurgião-dentista · Pesquisador · Professor</text>
+  </g>
+  <g transform="translate(66 262)"><g class="fadein d3">
+    <text x="0" y="0" font-family="Cascadia Mono, Consolas, 'SFMono-Regular', monospace" font-size="17" fill="#2f5bd3">&gt;</text>
+    <g transform="translate(22 0)">
+      <text class="rot r0" x="0" y="0">epidemiologia com dados do DATASUS e do SINAN</text><text class="rot r1" x="0" y="0">prontuários eletrônicos com auditoria</text><text class="rot r2" x="0" y="0">IA clínica com revisão humana</text><text class="rot r3" x="0" y="0">ensino em urgência e emergência</text>
+    </g>
+  </g></g>
+
+  <!-- ECG que vira código -->
+  <g transform="translate(800 108)">
+    <path class="ecg" d="M0 60 H90 L104 60 L112 44 L120 60 H150 L160 60 L168 8 L178 104 L188 60 H230 L244 60 L258 38 L276 60 H330" fill="none" stroke="url(#fade)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="code" font-family="Cascadia Mono, Consolas, 'SFMono-Regular', monospace" font-weight="700" font-size="54" fill="#2f5bd3">
+      <text x="340" y="80">&lt;/&gt;</text>
+    </g>
+  </g>
+  <g transform="translate(800 268)"><g class="fadein d3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#7a7f8c">
+    <rect x="0" y="-16" width="128" height="26" rx="13" fill="#f3eee2" stroke="#e2dac8"/>
+    <text x="64" y="2" text-anchor="middle">medicina</text>
+    <rect x="138" y="-16" width="128" height="26" rx="13" fill="#f3eee2" stroke="#e2dac8"/>
+    <text x="202" y="2" text-anchor="middle">odontologia</text>
+    <rect x="276" y="-16" width="108" height="26" rx="13" fill="#f3eee2" stroke="#e2dac8"/>
+    <text x="330" y="2" text-anchor="middle">dados</text>
+  </g></g>
+</svg>
