@@ -1,0 +1,55 @@
+name: Imagens do perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # 06:17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["profile-3d-contrib/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: false
+
+jobs:
+  cobra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#2f5bd3&color_dots=#efe9dc,#ecd9ae,#ddb56b,#c48f2c,#8a5a10
+            dist/snake-dark.svg?color_snake=#8fb3ff&color_dots=#171c2e,#3a3220,#7a5a22,#b98330,#e6a845
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  contribuicoes-3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
+      - name: Salvar a imagem
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib
+          if git commit -m "Atualiza o gráfico 3D de contribuições"; then
+            git pull --rebase
+            git push
+          fi

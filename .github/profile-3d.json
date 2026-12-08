@@ -1,0 +1,28 @@
+{
+  "type": "normal",
+  "fileName": "perfil-3d.svg",
+  "backgroundColor": "#fbf8f1",
+  "foregroundColor": "#1b2133",
+  "strongColor": "#b8771a",
+  "weakColor": "#7a7f8c",
+  "radarColor": "#2f5bd3",
+  "growingAnimation": true,
+  "contribColors": ["#ece5d6", "#ecd9ae", "#ddb56b", "#c48f2c", "#8a5a10"],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repositórios",
+    "review": "Revisões",
+    "pullreq": "Pull requests",
+    "issue": "Issues",
+    "contrib": "contribuições"
+  },
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0e1220",
+    "foregroundColor": "#f3f1ea",
+    "strongColor": "#e6a845",
+    "weakColor": "#7f879c",
+    "radarColor": "#8fb3ff",
+    "contribColors": ["#1b2133", "#3a3220", "#7a5a22", "#b98330", "#e6a845"]
+  }
+}

@@ -47,7 +47,7 @@
   <g transform="translate(66 262)"><g class="fadein d3">
     <text x="0" y="0" font-family="Cascadia Mono, Consolas, 'SFMono-Regular', monospace" font-size="17" fill="#2f5bd3">&gt;</text>
     <g transform="translate(22 0)">
-      <text class="rot r0" x="0" y="0">epidemiologia com dados do DATASUS e do SINAN</text><text class="rot r1" x="0" y="0">prontuários eletrônicos com auditoria</text><text class="rot r2" x="0" y="0">IA clínica com revisão humana</text><text class="rot r3" x="0" y="0">ensino em urgência e emergência</text>
+      <text class="rot r0" x="0" y="0">epidemiologia com dados do DATASUS e do SINAN</text><text class="rot r1" x="0" y="0">prontuários eletrônicos com auditoria</text><text class="rot r2" x="0" y="0">IA clínica com revisão humana</text><text class="rot r3" x="0" y="0">revisão de artigos científicos</text>
     </g>
   </g></g>
 

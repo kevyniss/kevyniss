@@ -9,45 +9,25 @@
   <img alt="Português e espanhol" src="https://img.shields.io/badge/idiomas-portugu%C3%AAs%20%C2%B7%20espa%C3%B1ol-1b2133?style=flat-square&labelColor=0e1220">
 </p>
 
-Sou médico e cirurgião-dentista, pesquisador e professor, com vínculos acadêmicos no Brasil e no Paraguai. Uso código para resolver problemas que vejo no consultório, na sala de aula e na pesquisa: prontuários que registram quem leu o quê, questionários que chegam ao médico antes da consulta e análises de dados públicos de saúde.
+Sou médico e cirurgião-dentista, pesquisador e professor, com vínculos acadêmicos no Brasil e no Paraguai. Uso código para resolver problemas que vejo no consultório e na pesquisa: prontuários que registram quem leu o quê, questionários que chegam ao médico antes da consulta e análises de dados públicos de saúde.
 
 <table>
   <tr><td><b>Clínica</b></td><td>Medicina pela UITF e Odontologia pela UNIEVANGÉLICA</td></tr>
   <tr><td><b>Pesquisa</b></td><td>Epidemiologia de doenças infecciosas com dados brasileiros do SINAN e do DATASUS: tuberculose, sífilis gestacional e congênita, meningite. Revisor de periódicos indexados da Elsevier</td></tr>
-  <tr><td><b>Ensino</b></td><td>Curso Técnico em Enfermagem, com aulas de urgência e emergência</td></tr>
-  <tr><td><b>Design</b></td><td>Identidade visual e interfaces, do logotipo à tela</td></tr>
 </table>
 
 ## O que estou construindo
 
-Os repositórios são privados. Aqui fica o resumo de cada projeto.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projetos/voz-dark.svg"><img src="assets/projetos/voz-light.svg" alt="Prontuário V OZ: documentação clínica por voz" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projetos/alergia-dark.svg"><img src="assets/projetos/alergia-light.svg" alt="Prontuário clínico de alergia e imunologia, em produção" width="49%"></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projetos/antes-dark.svg"><img src="assets/projetos/antes-light.svg" alt="Antes da consulta: questionários pré-consulta em pediatria" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projetos/faro-dark.svg"><img src="assets/projetos/faro-light.svg" alt="Faro: radar de imóveis de leilão" width="49%"></picture>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Prontuário V OZ</h3>
-      A consulta falada vira registro clínico rastreável, trecho por trecho, com revisão humana obrigatória antes de exportar.<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>Whisper</code> <code>Ollama</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Prontuário de alergia e imunologia</h3>
-      Agenda de duas unidades, testes de puntura, imunoterapia, laudos em PDF e auditoria de cada leitura. Em produção.<br><br>
-      <code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Antes da consulta</h3>
-      Questionários enviados às famílias antes da consulta pediátrica. O resultado vai só para o médico, com a separação garantida no banco.<br><br>
-      <code>React</code> <code>Supabase</code> <code>pgTAP</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Faro</h3>
-      Radar de imóveis de leilão: coleta das fontes oficiais, histórico de preços e score de 0 a 100 explicado fator a fator.<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>Next.js</code>
-    </td>
-  </tr>
-</table>
+<sub>Repositórios privados. Fora de produção, os projetos usam só dados sintéticos.</sub>
 
 ## Ferramentas
 
@@ -68,8 +48,13 @@ Os repositórios são privados. Aqui fica o resumo de cada projeto.
 ## Contribuições
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/perfil-3d.svg">
+  <img src="profile-3d-contrib/perfil-3d.svg" alt="Gráfico 3D das contribuições do último ano" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevyniss/kevyniss/output/snake-dark.svg">
   <img alt="Cobra comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/kevyniss/kevyniss/output/snake-light.svg" width="100%">
 </picture>
 
-<sub>Gerado todo dia pelo <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub>
+<p align="right"><sub>Atualizado todo dia por <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> e <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub></p>
